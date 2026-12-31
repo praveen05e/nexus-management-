@@ -13,6 +13,7 @@ import {
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Input, Select } from "@/components/ui/input";
+import { PasswordInput } from "@/components/ui/password-input";
 import { Badge } from "@/components/ui/badge";
 import {
   calculatePlanRewards,
@@ -317,9 +318,8 @@ export default function AddNexusUserPage() {
                   <label className="text-xs font-medium text-zinc-700">
                     Nexus Password *
                   </label>
-                  <Input
+                  <PasswordInput
                     required
-                    type="password"
                     value={form.nexusPassword}
                     onChange={(e) =>
                       setForm({ ...form, nexusPassword: e.target.value })
@@ -347,9 +347,8 @@ export default function AddNexusUserPage() {
                   <label className="text-xs font-medium text-zinc-700">
                     Email Password *
                   </label>
-                  <Input
+                  <PasswordInput
                     required
-                    type="password"
                     value={form.emailPassword}
                     onChange={(e) =>
                       setForm({ ...form, emailPassword: e.target.value })

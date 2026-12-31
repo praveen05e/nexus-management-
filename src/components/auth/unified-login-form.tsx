@@ -5,6 +5,7 @@ import { useRouter } from "next/navigation";
 import { ShieldCheck, Loader2 } from "lucide-react";
 import { Card, CardContent } from "@/components/ui/card";
 import { Input } from "@/components/ui/input";
+import { PasswordInput } from "@/components/ui/password-input";
 import { Button } from "@/components/ui/button";
 
 export function UnifiedLoginForm() {
@@ -81,8 +82,7 @@ export function UnifiedLoginForm() {
             <label className="text-xs font-medium text-zinc-700">
               Password or 4-Digit PIN
             </label>
-            <Input
-              type="password"
+            <PasswordInput
               placeholder="••••••••"
               value={secret}
               onChange={(e) => setSecret(e.target.value)}

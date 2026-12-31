@@ -15,6 +15,7 @@ import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import { Input } from "@/components/ui/input";
+import { PasswordInput } from "@/components/ui/password-input";
 
 interface LeaderItem {
   id: string;
@@ -453,9 +454,8 @@ export default function AdminLeadersPage() {
                   <label className="text-xs font-medium text-zinc-700">
                     Four-Digit Login PIN
                   </label>
-                  <Input
+                  <PasswordInput
                     required
-                    type="password"
                     inputMode="numeric"
                     maxLength={4}
                     pattern="\d{4}"
@@ -576,8 +576,7 @@ export default function AdminLeadersPage() {
                   <label className="text-xs font-medium text-zinc-700">
                     Reset 4-Digit PIN (leave blank to keep current)
                   </label>
-                  <Input
-                    type="password"
+                  <PasswordInput
                     inputMode="numeric"
                     maxLength={4}
                     pattern="\d{4}"
