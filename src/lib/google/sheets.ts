@@ -278,7 +278,7 @@ export async function appendNexusUserToLeaderSheet(
   const appendRes = await sheets.spreadsheets.values.append({
     spreadsheetId: connection.spreadsheet_id,
     range: `'${SHEET_TAB_NAME}'!A:Q`,
-    valueInputOption: "USER_ENTERED",
+    valueInputOption: "RAW",
     insertDataOption: "INSERT_ROWS",
     requestBody: { values },
   });
